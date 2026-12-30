@@ -1,0 +1,6 @@
+{
+  "name": "DK Travels",
+  "description": "AC Force Traveller passenger van rental with driver based in Arani, Tiruvannamalai District, Tamil Nadu. Comfortable 12+1 passenger group travel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

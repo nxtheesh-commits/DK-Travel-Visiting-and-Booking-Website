@@ -1,0 +1,228 @@
+@import "tailwindcss";
+
+:root,
+html[data-theme="dark"] {
+  --dk-bg: #14213D;
+  --dk-bg-alt: #0F192E;
+  --dk-surface: #1B2C4F;
+  --dk-surface-elevated: #223660;
+  --dk-input: #0F192E;
+  --dk-header-scrolled: rgba(15, 25, 46, 0.96);
+  --dk-lightbox-bg: rgba(15, 25, 46, 0.96);
+  --dk-text: #F4EDED;
+  --dk-muted: #C9C0C0;
+  --dk-coral: #FF6B5B;
+  --dk-coral-hover: #FF8274;
+  --dk-coral-text: #FF6B5B;
+  --dk-on-coral: #14213D;
+  --dk-error: #FF8F82;
+  --dk-border: rgba(244, 237, 237, 0.12);
+  --dk-border-strong: rgba(244, 237, 237, 0.24);
+  --dk-vehicle-shadow: drop-shadow(0 24px 60px rgba(255, 107, 91, 0.3));
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  --dk-bg: #F4EDED;
+  --dk-bg-alt: #EAE0DE;
+  --dk-surface: #FFFFFF;
+  --dk-surface-elevated: #FDF9F8;
+  --dk-input: #F8F3F2;
+  --dk-header-scrolled: rgba(244, 237, 237, 0.96);
+  --dk-lightbox-bg: rgba(244, 237, 237, 0.97);
+  --dk-text: #14213D;
+  --dk-muted: #465169;
+  --dk-coral: #FF6B5B;
+  --dk-coral-hover: #FF5947;
+  --dk-coral-text: #C93E30;
+  --dk-on-coral: #14213D;
+  --dk-error: #B42318;
+  --dk-border: rgba(20, 33, 61, 0.12);
+  --dk-border-strong: rgba(20, 33, 61, 0.22);
+  --dk-vehicle-shadow:
+    drop-shadow(0 18px 34px rgba(20, 33, 61, 0.22))
+    drop-shadow(0 12px 46px rgba(255, 107, 91, 0.26));
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-dk-navy: #14213D;
+  --color-dk-cream: #F4EDED;
+  --color-dk-bg: var(--dk-bg);
+  --color-dk-bg-alt: var(--dk-bg-alt);
+  --color-dk-surface: var(--dk-surface);
+  --color-dk-surface-elevated: var(--dk-surface-elevated);
+  --color-dk-input: var(--dk-input);
+  --color-dk-text: var(--dk-text);
+  --color-dk-muted: var(--dk-muted);
+  --color-dk-coral: var(--dk-coral);
+  --color-dk-coral-hover: var(--dk-coral-hover);
+  --color-dk-coral-text: var(--dk-coral-text);
+  --color-dk-on-coral: var(--dk-on-coral);
+  --color-dk-error: var(--dk-error);
+  --color-dk-border: var(--dk-border);
+  --color-dk-border-strong: var(--dk-border-strong);
+  --font-display: "Plus Jakarta Sans", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-padding-top: 84px;
+    color: var(--dk-text);
+    background-color: var(--dk-bg);
+  }
+
+  html[lang="ta"] {
+    font-family: "Noto Sans Tamil", "DM Sans", system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    color: var(--dk-text);
+  }
+
+  html[lang="ta"] h1,
+  html[lang="ta"] h2,
+  html[lang="ta"] h3,
+  html[lang="ta"] h4 {
+    font-family: "Noto Sans Tamil", "Plus Jakarta Sans", system-ui, sans-serif;
+    line-height: 1.3;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--dk-bg);
+    color: var(--dk-text);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: var(--dk-coral);
+  }
+}
+
+.dk-header-scrolled {
+  background-color: var(--dk-header-scrolled);
+}
+
+.dk-lightbox-surface {
+  background-color: var(--dk-lightbox-bg);
+}
+
+.dk-hero-vehicle-filter {
+  filter: var(--dk-vehicle-shadow);
+}
+
+/* Aesthetic Coral glows & ambient shades (tuned for both Dark and Light themes) */
+.dk-coral-glow {
+  box-shadow:
+    0 22px 58px -18px rgba(255, 107, 91, 0.34),
+    0 0 28px -8px rgba(255, 107, 91, 0.22),
+    0 0 0 1px rgba(255, 107, 91, 0.28);
+}
+
+html[data-theme="light"] .dk-coral-glow {
+  box-shadow:
+    0 22px 54px -20px rgba(20, 33, 61, 0.14),
+    0 12px 34px -14px rgba(255, 107, 91, 0.28),
+    0 0 0 1px rgba(255, 107, 91, 0.3);
+}
+
+.dk-coral-glow-soft {
+  box-shadow:
+    0 18px 46px -22px rgba(255, 107, 91, 0.26),
+    0 0 0 1px rgba(255, 107, 91, 0.16);
+}
+
+html[data-theme="light"] .dk-coral-glow-soft {
+  box-shadow:
+    0 14px 36px -18px rgba(20, 33, 61, 0.11),
+    0 8px 24px -12px rgba(255, 107, 91, 0.22),
+    0 0 0 1px rgba(255, 107, 91, 0.2);
+}
+
+.dk-coral-glow-hover {
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dk-coral-glow-hover:hover {
+  border-color: rgba(255, 107, 91, 0.55);
+  box-shadow:
+    0 16px 38px -14px rgba(255, 107, 91, 0.34),
+    0 0 22px -6px rgba(255, 107, 91, 0.22);
+}
+
+html[data-theme="light"] .dk-coral-glow-hover:hover {
+  border-color: rgba(255, 107, 91, 0.65);
+  box-shadow:
+    0 16px 32px -16px rgba(20, 33, 61, 0.16),
+    0 10px 24px -10px rgba(255, 107, 91, 0.28);
+}
+
+.dk-coral-text-glow {
+  text-shadow:
+    0 0 30px rgba(255, 107, 91, 0.36),
+    0 2px 14px rgba(255, 107, 91, 0.2);
+}
+
+html[data-theme="light"] .dk-coral-text-glow {
+  text-shadow:
+    0 0 26px rgba(255, 107, 91, 0.26),
+    0 1px 10px rgba(255, 107, 91, 0.14);
+}
+
+.dk-coral-text-glow-subtle {
+  text-shadow: 0 0 18px rgba(255, 107, 91, 0.28);
+}
+
+html[data-theme="light"] .dk-coral-text-glow-subtle {
+  text-shadow: 0 0 14px rgba(255, 107, 91, 0.16);
+}
+
+.dk-coral-btn-glow {
+  box-shadow:
+    0 10px 28px -8px rgba(255, 107, 91, 0.45),
+    0 0 0 1px rgba(255, 107, 91, 0.35);
+}
+
+.dk-coral-btn-glow:hover {
+  box-shadow:
+    0 14px 34px -6px rgba(255, 107, 91, 0.6),
+    0 0 18px -4px rgba(255, 107, 91, 0.35);
+}
+
+.dk-section-reveal {
+  animation: dkFadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes dkFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  body {
+    transition: none;
+  }
+  .dk-section-reveal {
+    animation: none;
+  }
+}
