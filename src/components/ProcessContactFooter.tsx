@@ -17,9 +17,9 @@ interface ProcessContactFooterProps {
 }
 
 const ARANI_MAP_EMBED_URL =
-  'https://maps.google.com/maps?q=Arani,Tiruvannamalai,Tamil+Nadu,India&t=&z=13&ie=UTF8&iwloc=&output=embed';
+  'https://maps.google.com/maps?q=M77F%2B5X8,+Saidapet,+Arani,+Tamil+Nadu+632301&t=&z=16&ie=UTF8&iwloc=&output=embed';
 const ARANI_MAP_EXTERNAL_URL =
-  'https://www.google.com/maps/search/?api=1&query=Arani,+Tiruvannamalai+District,+Tamil+Nadu,+India';
+  'https://www.google.com/maps/search/?api=1&query=M77F%2B5X8%2C+Saidapet%2C+Arani%2C+Tamil+Nadu+632301';
 
 export function ProcessContactFooter({ theme, content }: ProcessContactFooterProps) {
   const whatsappUrl = buildWhatsAppUrl();
@@ -209,7 +209,7 @@ export function ProcessContactFooter({ theme, content }: ProcessContactFooterPro
               </div>
               <div className="relative flex-1 min-h-[340px] sm:min-h-[400px] bg-dk-bg-alt">
                 <iframe
-                  title="DK Travels location map — Arani, Tiruvannamalai District, Tamil Nadu"
+                  title="DK Travels location map — M77F+5X8, Saidapet, Arani, Tamil Nadu 632301"
                   src={ARANI_MAP_EMBED_URL}
                   className="h-full w-full border-0 min-h-[340px] sm:min-h-[400px]"
                   loading="lazy"

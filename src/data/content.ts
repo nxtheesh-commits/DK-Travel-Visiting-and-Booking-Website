@@ -5,8 +5,8 @@ export const SITE_CONTENT = {
     brand: {
       name: 'DK Travels',
       tagline: 'Your Journey. Our Responsibility.',
-      locationShort: 'Arani, Tiruvannamalai District',
-      locationFull: 'Arani, Tiruvannamalai District, Tamil Nadu, India',
+      locationShort: 'Saidapet, Arani, Tamil Nadu 632301',
+      locationFull: 'M77F+5X8, Saidapet, Arani, Tamil Nadu 632301',
     },
     nav: {
       home: 'Home',
@@ -24,7 +24,7 @@ export const SITE_CONTENT = {
       darkTheme: 'Switch to dark theme',
     },
     hero: {
-      kicker: 'Arani, Tamil Nadu · AC Passenger Van Rental',
+      kicker: 'Saidapet, Arani, Tamil Nadu · AC Passenger Van Rental',
       headline: 'Travel Beyond Destinations.',
       supportingHeadline: 'Comfortable Journeys. Reliable Service. Every Mile Matters.',
       intro:
@@ -91,13 +91,13 @@ export const SITE_CONTENT = {
       kicker: 'About DK Travels',
       heading: 'Your Trusted Travel Companion',
       paragraphs: [
-        'DK Travels is a passenger transportation service based in Arani, Tiruvannamalai District, Tamil Nadu. We provide comfortable AC Force Traveller rental services with a dedicated driver for individuals, families and groups.',
+        'DK Travels is a passenger transportation service based at M77F+5X8, Saidapet, Arani, Tamil Nadu 632301. We provide comfortable AC Force Traveller rental services with a dedicated driver for individuals, families and groups.',
         "Whether it's a family vacation, pilgrimage, group outing, special occasion or personal trip, DK Travels aims to make every journey comfortable and convenient.",
       ],
       note:
         'Note: DK Travels provides passenger van rental with driver only — we are not a tour package agency.',
       highlights: [
-        'Based in Arani, Tiruvannamalai District',
+        'Based at Saidapet, Arani, Tamil Nadu 632301',
         'AC Force Traveller passenger van',
         '12 passenger seating configuration (12+D)',
         'Dedicated driver included',
@@ -107,7 +107,7 @@ export const SITE_CONTENT = {
         label: 'Management',
         role: 'Managed by',
         name: 'Rajkumar S.',
-        location: 'Arani, Tiruvannamalai District, Tamil Nadu',
+        location: 'M77F+5X8, Saidapet, Arani, Tamil Nadu 632301',
         contactLabel: 'Direct Phone & WhatsApp',
         emailLabel: 'Email',
       },
@@ -267,12 +267,12 @@ export const SITE_CONTENT = {
       callCta: 'Call Now',
       whatsappCta: 'WhatsApp Enquiry',
       emailCta: 'Send Email',
-      mapLabel: 'Arani, Tiruvannamalai District, Tamil Nadu',
+      mapLabel: 'M77F+5X8, Saidapet, Arani, Tamil Nadu 632301',
       mapOpenLink: 'Open in Google Maps',
     },
     footer: {
       description:
-        'AC Force Traveller (12+D) passenger van rental with a dedicated driver, based in Arani, Tiruvannamalai District, Tamil Nadu.',
+        'AC Force Traveller (12+D) passenger van rental with a dedicated driver, based at M77F+5X8, Saidapet, Arani, Tamil Nadu 632301.',
       quickLinksTitle: 'Quick Navigation',
       servicesTitle: 'Travel Services',
       contactTitle: 'Contact Details',
@@ -310,8 +310,8 @@ export const SITE_CONTENT = {
     brand: {
       name: 'DK Travels',
       tagline: 'உங்கள் பயணம். எங்கள் பொறுப்பு.',
-      locationShort: 'ஆரணி, திருவண்ணாமலை மாவட்டம்',
-      locationFull: 'ஆரணி, திருவண்ணாமலை மாவட்டம், தமிழ்நாடு, இந்தியா',
+      locationShort: 'சைதாப்பேட்டை, ஆரணி, தமிழ்நாடு 632301',
+      locationFull: 'M77F+5X8, சைதாப்பேட்டை, ஆரணி, தமிழ்நாடு 632301',
     },
     nav: {
       home: 'முகப்பு',
@@ -329,7 +329,7 @@ export const SITE_CONTENT = {
       darkTheme: 'இருள் தீமிற்கு மாற்றவும்',
     },
     hero: {
-      kicker: 'ஆரணி, தமிழ்நாடு · ஏசி பயணிகள் வேன் வாடகை',
+      kicker: 'சைதாப்பேட்டை, ஆரணி, தமிழ்நாடு · ஏசி பயணிகள் வேன் வாடகை',
       headline: 'எல்லையைத் தாண்டிப் பயணியுங்கள்.',
       supportingHeadline: 'சுகமான பயணம். நம்பகமான சேவை. ஒவ்வொரு மைலும் முக்கியம்.',
       intro:
@@ -396,13 +396,13 @@ export const SITE_CONTENT = {
       kicker: 'DK Travels பற்றி',
       heading: 'உங்கள் நம்பகமான பயணத் துணைவர்',
       paragraphs: [
-        'DK Travels என்பது தமிழ்நாட்டின் திருவண்ணாமலை மாவட்டம், ஆரணியைத் தளமாகக் கொண்ட பயணிகள் போக்குவரத்துச் சேவையாகும். தனிநபர்கள், குடும்பங்கள் மற்றும் குழுக்களுக்காக பிரத்யேக ஓட்டுநருடன் கூடிய சுகமான ஏசி Force Traveller வாடகைச் சேவையை வழங்குகிறோம்.',
+        'DK Travels என்பது M77F+5X8, சைதாப்பேட்டை, ஆரணி, தமிழ்நாடு 632301 முகவரியைத் தளமாகக் கொண்ட பயணிகள் போக்குவரத்துச் சேவையாகும். தனிநபர்கள், குடும்பங்கள் மற்றும் குழுக்களுக்காக பிரத்யேக ஓட்டுநருடன் கூடிய சுகமான ஏசி Force Traveller வாடகைச் சேவையை வழங்குகிறோம்.',
         'குடும்பச் சுற்றுலா, ஆன்மீகப் பயணம், நண்பர்கள் பயணம், திருமண நிகழ்வுகள் அல்லது தனிப்பட்ட பயணம் எதுவாக இருந்தாலும், ஒவ்வொரு பயணத்தையும் சௌகரியமாகவும் வசதியாகவும் மாற்றுவதே எங்கள் நோக்கம்.',
       ],
       note:
         'குறிப்பு: DK Travels ஓட்டுநருடன் கூடிய பயணிகள் வேன் வாடகை சேவையை மட்டுமே வழங்குகிறது — சுற்றுலா பேக்கேஜ் நிறுவனம் அல்ல.',
       highlights: [
-        'ஆரணி, திருவண்ணாமலை மாவட்டத்தில் செயல்படுகிறது',
+        'சைதாப்பேட்டை, ஆரணி, தமிழ்நாடு 632301 முகவரியில் செயல்படுகிறது',
         'ஏசி Force Traveller பயணிகள் வேன்',
         '12 பயணிகள் இருக்கை அமைப்பு (12+D)',
         'பிரத்யேக ஓட்டுநர் உட்பட',
@@ -412,7 +412,7 @@ export const SITE_CONTENT = {
         label: 'நிர்வாகம்',
         role: 'நிர்வாகி',
         name: 'Rajkumar S.',
-        location: 'ஆரணி, திருவண்ணாமலை மாவட்டம், தமிழ்நாடு',
+        location: 'M77F+5X8, சைதாப்பேட்டை, ஆரணி, தமிழ்நாடு 632301',
         contactLabel: 'நேரடி தொலைபேசி & வாட்ஸ்அப்',
         emailLabel: 'மின்னஞ்சல்',
       },
@@ -572,12 +572,12 @@ export const SITE_CONTENT = {
       callCta: 'இப்போதே அழைக்க',
       whatsappCta: 'வாட்ஸ்அப் விசாரணை',
       emailCta: 'மின்னஞ்சல் அனுப்ப',
-      mapLabel: 'ஆரணி, திருவண்ணாமலை மாவட்டம், தமிழ்நாடு',
+      mapLabel: 'M77F+5X8, சைதாப்பேட்டை, ஆரணி, தமிழ்நாடு 632301',
       mapOpenLink: 'Google Maps-இல் திறக்க',
     },
     footer: {
       description:
-        'ஆரணி, திருவண்ணாமலை மாவட்டம், தமிழ்நாட்டைத் தளமாகக் கொண்ட ஓட்டுநருடன் கூடிய ஏசி Force Traveller (12+D) பயணிகள் வேன் வாடகை சேவை.',
+        'M77F+5X8, சைதாப்பேட்டை, ஆரணி, தமிழ்நாடு 632301 முகவரியைத் தளமாகக் கொண்ட ஓட்டுநருடன் கூடிய ஏசி Force Traveller (12+D) பயணிகள் வேன் வாடகை சேவை.',
       quickLinksTitle: 'விரைவு இணைப்புகள்',
       servicesTitle: 'பயணச் சேவைகள்',
       contactTitle: 'தொடர்பு விவரங்கள்',
