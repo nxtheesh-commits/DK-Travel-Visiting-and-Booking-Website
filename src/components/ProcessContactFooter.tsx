@@ -30,7 +30,6 @@ export function ProcessContactFooter({ theme, content }: ProcessContactFooterPro
     { href: '#vehicle', label: content.nav.vehicle },
     { href: '#services', label: content.nav.services },
     { href: '#pricing', label: content.nav.pricing },
-    { href: '#gallery', label: content.nav.gallery },
     { href: '#contact', label: content.nav.contact },
   ];
 

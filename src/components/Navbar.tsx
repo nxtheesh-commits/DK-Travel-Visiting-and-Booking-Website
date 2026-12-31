@@ -45,7 +45,6 @@ export function Navbar({
     { href: '#vehicle', label: content.nav.vehicle },
     { href: '#services', label: content.nav.services },
     { href: '#pricing', label: content.nav.pricing },
-    { href: '#gallery', label: content.nav.gallery },
     { href: '#contact', label: content.nav.contact },
   ];
 
